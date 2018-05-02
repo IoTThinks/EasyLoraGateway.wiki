@@ -1,7 +1,7 @@
 Welcome to the Easy Lora Gateway wiki!
 
 ### A. Quick-Start
-We would like to build a very SIMPLE and EASY LoRa infrasture for small-scale testing and development. The project comprises of two main components only:
+We would like to build a very SIMPLE and EASY LoRa infrastructure for small-scale testing and development. The project comprises of two main components only:
 * Easy LoRa Gateway: A simple and single channel LoRa gateway using easy-to-find boards and modules. The gateway should be very easy to use, cheap and for small scale.
 * Easy Lora Node: A simple and single channel LoRa node with easy-to-find boards. The node should be very easy to use, to try and to integrate with other sensor codes.
 
