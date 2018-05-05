@@ -15,15 +15,15 @@
 ### [5.2 Software development](https://github.com/IoTThinks/EasyLoraGateway/wiki/Software-development-guide-for-Easy-LoRa-Gateway)
 * Compilation guide
 * Main EasyLoraGateway
-* Serial
+* [Serial](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#1-serial)
 * Ethernet
-* SD
+* [SD](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#2-sd)
 * MQTT
 * LoRA
 * OTA
 * rOTA
 * Web server
-* LED
+* [LED](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#3-led)
 
 ## [6. Easy Lora Node](https://github.com/IoTThinks/EasyLoraGateway/wiki/Easy-Lora-Node)
 ### [6.1 Hardware guide](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guide-for-Easy-Lora-Gateway)
