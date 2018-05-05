@@ -4,4 +4,4 @@
 
 ## 3. Main characteristics
 
-## 4. LoRa WAN
+## 4. LoRaWAN
