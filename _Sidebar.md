@@ -1,7 +1,7 @@
 # Documentation
 ## [HOME](https://github.com/IoTThinks/EasyLoraGateway/wiki)
 ## 1. Goals
-## [2. Features and TODO](https://github.com/IoTThinks/EasyLoraGateway/wiki/Features-and-TODO)
+## [2. Features and TODO](https://github.com/IoTThinks/EasyLoraGateway/wiki/Features-and-TODOs)
 
 ## 3. Easy Lora Gateway
 ### 3.1 Hardware guides
