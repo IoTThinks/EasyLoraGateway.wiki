@@ -1,7 +1,10 @@
 # Documentation
 ## [HOME](https://github.com/IoTThinks/EasyLoraGateway/wiki)
 ## [1. Goals](https://github.com/IoTThinks/EasyLoraGateway/wiki#1-goals)
-## 2. Long range - LoRa
+## [2. Long range - LoRa](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa)
+### 2.1 What is LoRa?
+### 2.2 Why LoRa?
+### 2.3 Main characteristics of LoRa
 ## [3. System Architecture](https://github.com/IoTThinks/EasyLoraGateway/wiki#2-system-architecture)
 ## [4. Features and TODOs](https://github.com/IoTThinks/EasyLoraGateway/wiki/Features-and-TODOs)
 
