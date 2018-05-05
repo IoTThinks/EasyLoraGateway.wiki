@@ -1,7 +1,7 @@
 ## 1. Board
 We fully test option 1 but option 2 should work (with minor changes), too.
 
-### 1.1 Heltec ESP32 - WiFi Lora 32 (Recommended)
+### 1.1 Heltec ESP32 - WiFi Lora 32 - RECOMMENDED
 * ESP32 board with LoRa, WiFi, BLE support. It even has a built-in LCD. Suggested board: https://iotmaker.vn/board-esp32-wifi-lora-32.html
 ![heltec](https://user-images.githubusercontent.com/29994971/39508060-1f5dbaee-4e0b-11e8-85a1-93f221e583cb.jpg)
 
@@ -13,7 +13,7 @@ We fully test option 1 but option 2 should work (with minor changes), too.
 ![ai32](https://user-images.githubusercontent.com/29994971/39508204-c50b7dfa-4e0b-11e8-8b1e-94c6deafa8c4.jpg)
 
 ## 2. Antenna
-### 2.1 External 433Mhz antenna - Recommended
+### 2.1 External 433Mhz antenna - RECOMMENDED
 * For long range. Suggested antenna: http://hshop.vn/products/anten-433-mhz-2dbi-sma-duc
 ![loraattenna](https://user-images.githubusercontent.com/29994971/39508877-402c5854-4e0e-11e8-854d-f9032134249c.JPG)
 
