@@ -22,7 +22,7 @@
 * [LoRA](https://github.com/IoTThinks/EasyLoraGateway/wiki/LoRa-modules-for-Easy-LoRa-Gateway)
 * [OTA](https://github.com/IoTThinks/EasyLoraGateway/wiki/OTA-modules-for-Easy-LoRa-Gateway#1-ota)
 * [rOTA](https://github.com/IoTThinks/EasyLoraGateway/wiki/OTA-modules-for-Easy-LoRa-Gateway#2-remote-ota)
-* Web server
+* [Web server](https://github.com/IoTThinks/EasyLoraGateway/wiki/Web-server-modules-for-Easy-LoRa-Gateway)
 * [LED](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#3-led)
 
 ## [6. Easy Lora Node](https://github.com/IoTThinks/EasyLoraGateway/wiki/Easy-Lora-Node)
