@@ -1,7 +1,7 @@
-Welcome to the Easy Lora Gateway wiki! We are LoRa hobbyists. We hope you and us could learn something from this project.
+Welcome to the Easy Lora Gateway wiki! We are **LoRa **hobbyists. We hope you and us could learn something from this project.
 
 ### 1. Goals
-We would like to build a very SIMPLE and EASY LoRa infrastructure for small-scale testing and development. The project comprises of two main components only:
+We would like to build a very **SIMPLE **and **EASY **LoRa infrastructure for small-scale testing and development. The project comprises of two main components only:
 * Easy LoRa Gateway: A simple and single channel LoRa gateway using easy-to-find boards and modules. The gateway should be very easy to use, cheap and for small scale.
 * Easy Lora Node: A simple and single channel LoRa node with easy-to-find boards. The node should be very easy to use, to try and to integrate with other sensor codes.
 
