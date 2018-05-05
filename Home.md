@@ -1,11 +1,11 @@
 Welcome to the Easy Lora Gateway wiki!
 
-### A. Quick-Start
+### 1. Goals
 We would like to build a very SIMPLE and EASY LoRa infrastructure for small-scale testing and development. The project comprises of two main components only:
 * Easy LoRa Gateway: A simple and single channel LoRa gateway using easy-to-find boards and modules. The gateway should be very easy to use, cheap and for small scale.
 * Easy Lora Node: A simple and single channel LoRa node with easy-to-find boards. The node should be very easy to use, to try and to integrate with other sensor codes.
 
-### B. Architecture Overview
+### 2. System architecture
 We do not try to do something complicated or LoRaWAN. The architecture is bellow:
 * The LoRa Node sends messages to LoRa gateway.
 * The LoRa Gateway receives LoRa messages from LoRa nodes and forwards them to a public MQTT via TCP/IP.
