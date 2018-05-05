@@ -19,7 +19,7 @@
 * Ethernet
 * [SD](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#2-sd)
 * MQTT
-* LoRA
+* [LoRA](https://github.com/IoTThinks/EasyLoraGateway/wiki/LoRa-modules-for-Easy-LoRa-Gateway)
 * OTA
 * rOTA
 * Web server
