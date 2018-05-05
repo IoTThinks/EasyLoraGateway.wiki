@@ -5,7 +5,7 @@
 
 ## 3. Easy Lora Gateway
 ### 3.1 Hardware guides
-### 3.2 Software development guides
+### 3.2 Software development
 * Compilation guide
 * Main module
 * Serial
@@ -18,5 +18,8 @@
 * Web server
 * LED
 
+## 4. Easy Lora Node
+### 4.1 Hardware guides
+### 4.2 Software development
 
 
