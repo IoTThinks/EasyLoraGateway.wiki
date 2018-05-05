@@ -21,7 +21,7 @@
 
 ## [5. Easy Lora Node](https://github.com/IoTThinks/EasyLoraGateway/wiki/Easy-Lora-Node)
 ### [5.1 Hardware guide](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guide-for-Easy-Lora-Gateway)
-### 5.2 Software development
+### [5.2 Software development](https://github.com/IoTThinks/EasyLoraGateway/wiki/Software-development-guide-for-Easy-LoRa-Node)
 * Compilation guide
 * Main EasyLoraNode
 
