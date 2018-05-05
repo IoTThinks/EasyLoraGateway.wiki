@@ -14,5 +14,6 @@ Demo and buy at http://www.cloudfermi.com/hardware-module/som-esp32-3/
 
 ***
 ## 2. Antenna
+### 2.1 External 433Mhz antenna - Recommended
 * Any 433Mhz antenna. Recommended to have external antenna. Suggested antenna: http://hshop.vn/products/anten-433-mhz-2dbi-sma-duc
 ![loraattenna](https://user-images.githubusercontent.com/29994971/39508877-402c5854-4e0e-11e8-854d-f9032134249c.JPG)
