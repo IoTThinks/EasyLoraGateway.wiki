@@ -19,7 +19,7 @@
 * Web server
 * LED
 
-## 5. Easy Lora Node
+## [5. Easy Lora Node](https://github.com/IoTThinks/EasyLoraGateway/wiki/Easy-Lora-Node)
 ### 5.1 Hardware guides
 ### 5.2 Software development
 
