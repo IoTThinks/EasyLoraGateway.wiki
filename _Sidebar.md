@@ -5,8 +5,8 @@
 ## [3. Features and TODOs](https://github.com/IoTThinks/EasyLoraGateway/wiki/Features-and-TODOs)
 
 ## [4. Easy Lora Gateway](https://github.com/IoTThinks/EasyLoraGateway/wiki/Easy-Lora-Gateway)
-### [4.1 Hardware guides](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guides-for-Easy-Lora-Gateway)
-### 4.2 Software development
+### [4.1 Hardware guide](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guide-for-Easy-Lora-Gateway)
+### [4.2 Software development](https://github.com/IoTThinks/EasyLoraGateway/wiki/Software-development-guide-for-Easy-LoRa-Gateway)
 * Compilation guide
 * Main EasyLoraGateway
 * Serial
@@ -20,9 +20,9 @@
 * LED
 
 ## [5. Easy Lora Node](https://github.com/IoTThinks/EasyLoraGateway/wiki/Easy-Lora-Node)
-### [5.1 Hardware guides](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guides-for-Easy-Lora-Gateway)
+### [5.1 Hardware guide](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guide-for-Easy-Lora-Gateway)
 ### 5.2 Software development
-* Compilation guides
+* Compilation guide
 * Main EasyLoraNode
 
 
