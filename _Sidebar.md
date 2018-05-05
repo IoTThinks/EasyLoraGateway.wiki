@@ -16,7 +16,7 @@
 * Compilation guide
 * Main EasyLoraGateway
 * [Serial](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#1-serial)
-* Ethernet
+* [Ethernet](https://github.com/IoTThinks/EasyLoraGateway/wiki/Ethernet-modules-for-Easy-LoRa-Gateway)
 * [SD](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#2-sd)
 * [MQTT](https://github.com/IoTThinks/EasyLoraGateway/wiki/MQTT-modules-for-Easy-LoRa-Gateway)
 * [LoRA](https://github.com/IoTThinks/EasyLoraGateway/wiki/LoRa-modules-for-Easy-LoRa-Gateway)
