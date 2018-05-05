@@ -1,5 +1,5 @@
 We fully test option A but option B should work (with minor changes), too.
-### A. CloudFermi SOM-ESP32-3 (Lora SX1278 433MHz) - Recommended
+### 1. CloudFermi SOM-ESP32-3 (Lora SX1278 433MHz) - Recommended
 * ESP32 with LoRa, LAN and SD Card support.
 Demo and buy at http://www.cloudfermi.com/hardware-module/som-esp32-3/
 ![cloudfermi](https://user-images.githubusercontent.com/29994971/39508642-75b20678-4e0d-11e8-9ec9-5d32a3bec602.JPG)
@@ -8,7 +8,7 @@ Demo and buy at http://www.cloudfermi.com/hardware-module/som-esp32-3/
 
 ***
 
-### B. Generic ESP32 + RF SPI Lora SX1278 433Mhz Ra-02
+### 2. Generic ESP32 + RF SPI Lora SX1278 433Mhz Ra-02
 * ESP32 board: Any ESP32 board with SPI support. Suggested board: http://hshop.vn/products/kit-rf-thu-phat-wifi-ble-esp32-nodemcu-luanode32
 ![esp32](https://user-images.githubusercontent.com/29994971/39508121-75760dfa-4e0b-11e8-8746-a2648eaf7b3c.jpg)
 
