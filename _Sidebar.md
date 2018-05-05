@@ -5,7 +5,7 @@
 ## [3. Features and TODOs](https://github.com/IoTThinks/EasyLoraGateway/wiki/Features-and-TODOs)
 
 ## [4. Easy Lora Gateway](https://github.com/IoTThinks/EasyLoraGateway/wiki/Easy-Lora-Gateway)
-### 4.1 Hardware guides
+### [4.1 Hardware guides](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guides-for-Easy-Lora-Gateway)
 ### 4.2 Software development
 * Compilation guide
 * Main module
