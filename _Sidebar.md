@@ -14,7 +14,7 @@
 ### [5.1 Hardware guide](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guide-for-Easy-Lora-Gateway)
 ### [5.2 Software development](https://github.com/IoTThinks/EasyLoraGateway/wiki/Software-development-guide-for-Easy-LoRa-Gateway)
 * Compilation guide
-* Main EasyLoraGateway
+* [Main EasyLoraGateway](https://github.com/IoTThinks/EasyLoraGateway/wiki/Main-modules-for-Easy-LoRa-Gateway)
 * [Serial](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#1-serial)
 * [Ethernet](https://github.com/IoTThinks/EasyLoraGateway/wiki/Ethernet-modules-for-Easy-LoRa-Gateway)
 * [SD](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#2-sd)
