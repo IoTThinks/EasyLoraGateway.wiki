@@ -6,6 +6,6 @@
 ## 3. Easy Lora Gateway
 ### 3.1 Hardware guides
 ### 3.2 Software development guides
-* Compilation guide
-* EasyLoraGateway.ino
+#### Compilation guide
+#### EasyLoraGateway.ino
 
