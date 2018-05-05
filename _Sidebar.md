@@ -26,7 +26,7 @@
 * [LED](https://github.com/IoTThinks/EasyLoraGateway/wiki/Helper-modules-for-Easy-LoRa-Gateway#3-led)
 
 ## [6. Easy Lora Node](https://github.com/IoTThinks/EasyLoraGateway/wiki/Easy-Lora-Node)
-### [6.1 Hardware guide](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guide-for-Easy-Lora-Gateway)
+### [6.1 Hardware guide](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guide-for-Easy-Lora-Node)
 ### [6.2 Software development](https://github.com/IoTThinks/EasyLoraGateway/wiki/Software-development-guide-for-Easy-LoRa-Node)
 * [Compilation guide](https://github.com/IoTThinks/EasyLoraGateway/wiki/Compilation-guide-for-Easy-LoRa-Node)
 * [Main EasyLoraNode](https://github.com/IoTThinks/EasyLoraGateway/wiki/Main-modules-for-Easy-LoRa-Node)
