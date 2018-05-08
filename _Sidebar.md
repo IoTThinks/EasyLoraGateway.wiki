@@ -1,8 +1,8 @@
 # Documentation
 ## [HOME](https://github.com/IoTThinks/EasyLoraGateway/wiki)
 ## [1. Goals](https://github.com/IoTThinks/EasyLoraGateway/wiki#1-goals)
-## [2. Long range - LoRa](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa)
-### [2.1 What is LoRa?](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa#1-what-is-lora)
+## [2. Long range - LoRa](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa-and-LoRaWAN)
+### [2.1 What is LoRa?](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa-and-LoRaWAN#1-what-is-lora)
 ### [2.2 Why LoRa?](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa-and-LoRaWAN#2-why-lora)
 ### [2.3 Main characteristics](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa-and-LoRaWAN#3-main-characteristics)
 ### [2.4 LoRaWAN](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa-and-LoRaWAN#4-lorawan)
