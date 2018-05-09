@@ -9,7 +9,7 @@ LoRa is a patented wireless data communication technology developed by Cycleo of
 ## 2. Why LoRa?
 * <b>Long range</b>: LoRa signal can travel multiple miles from 1 - 10 km or more.
 * <b>Low power usage</b>: The devices are inexpensive and can run for years without needing a battery change. 
-* <b>Suitable to IoT devices<b>: This creates the ability to monitor devices that are difficult to access or out of range for wifi or cell service. 
+* <b>Suitable to IoT devices</b>: This creates the ability to monitor devices that are difficult to access or out of range for wifi or cell service. 
 
 <b>Limitations</b>
 The caveat to this wonderful technology is the limited amount of bandwidth it offers. 
