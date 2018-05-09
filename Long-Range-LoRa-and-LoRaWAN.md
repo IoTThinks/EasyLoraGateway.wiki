@@ -3,6 +3,7 @@ LoRa is a patented wireless data communication technology developed by Cycleo of
 * LoRa uses license-free sub-gigahertz radio frequency bands like 169 MHz, 433 MHz, 868 MHz (Europe) and 915 MHz (North America). 
 * LoRa enables very-long-range transmissions (more than 10 km in rural areas) with low power consumption.
 * The technology is presented in two parts — LoRa, the physical layer and LoRaWAN, the upper layers.
+
 ![what-lora-table-illustration-web](https://user-images.githubusercontent.com/29994971/39788992-5a7798ba-5357-11e8-9435-9eec17ee2ec2.gif)
 
 ## 2. Why LoRa?
@@ -10,3 +11,9 @@ LoRa is a patented wireless data communication technology developed by Cycleo of
 ## 3. Main characteristics
 
 ## 4. LoRaWAN
+LoRaWAN is a protocol specification built on top of the LoRa technology developed by the LoRa Alliance. 
+* It uses unlicensed radio spectrum in the Industrial, Scientific and Medical (ISM) bands to enable low power, wide area communication between remote sensors and gateways connected to the network. 
+* This standards-based approach to building a LPWAN allows for quick set up of public or private IoT networks anywhere using hardware and software that is bi-directionally secure, interoperable and mobile, provides accurate localization, and works the way you expect. 
+* The specification is available for free to download from the LoRa Alliance website today.
+
+![what-network_diagram](https://user-images.githubusercontent.com/29994971/39789037-a1095a66-5357-11e8-8ce4-e3a2d509285c.png)
