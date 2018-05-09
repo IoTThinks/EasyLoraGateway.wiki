@@ -11,12 +11,14 @@ LoRa is a patented wireless data communication technology developed by Cycleo of
 * <b>Low power usage</b>: The devices are inexpensive and can run for years without needing a battery change. 
 * <b>Suitable to IoT devices</b>: This creates the ability to monitor devices that are difficult to access or out of range for wifi or cell service. 
 
+![0617comm_table](https://user-images.githubusercontent.com/29994971/39789302-331bceb0-5359-11e8-8f91-a1e56e763907.gif)
+
 <b>Limitations</b>
 The caveat to this wonderful technology is the limited amount of bandwidth it offers. 
 * <b>Low bandwidth</b>: In order to have such a long range and extended battery life, the frequency of a LoRa transmission must be very low. 
 * <b>More bandwidth vs. range</b>: The more data you want to transfer at a time, the less distance and more battery you use. While it may seem pointless if you can’t use it to stream Netflix, there are plenty of cases where range and reliability trump bandwidth. 
 
-## 3. Main characteristics
+## 3. Main terminologies
 
 ## 4. LoRaWAN
 LoRaWAN is a protocol specification built on top of the LoRa technology developed by the LoRa Alliance. 
