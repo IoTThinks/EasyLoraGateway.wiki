@@ -21,9 +21,9 @@ The caveat to this wonderful technology is the limited amount of bandwidth it of
 ## 4. Main terminologies
 Four main configuration terminologies in LoRA.
 * Frequency: Commonly 433 MHz (Asia), 868 MHz (Europe) and 915 MHz (North America). 
-* Preamble Length:
+* Preamble Length: A LoRa frame begins with a preamble. After the preamble, there is an optional header. E.g: 8 bits.
 * Spreading Factor:
-* Signal bandwidth:
+* Signal bandwidth: The width of spectrum occupied by the chirp (the signal). E.g: 125Kbps
 * Coding Rate:
 
 ![terrm](https://user-images.githubusercontent.com/29994971/39789494-580ee292-535a-11e8-94ff-b72bc872c7ac.png)
