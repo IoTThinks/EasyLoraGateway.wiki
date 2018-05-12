@@ -1,5 +1,5 @@
 ## 1. Board
-We fully test option 1 but option 2 should work (with minor changes), too.
+We fully test option 1 but option 2 should work (with minor code changes but wiring in your own), too.
 
 ### 1.1 Heltec ESP32 - WiFi Lora 32 - RECOMMENDED
 * ESP32 board with LoRa, WiFi, BLE support. It even has a built-in LCD. Suggested board: https://iotmaker.vn/board-esp32-wifi-lora-32.html
