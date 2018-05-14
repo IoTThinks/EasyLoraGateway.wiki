@@ -1,11 +1,11 @@
 ## 1. Board
 We fully test option 1 but option 2 should work (with minor changes), too.
-### 1.1 CloudFermi SOM-ESP32-3 (Lora SX1278 433MHz) - RECOMMENDED
+### 1.1 CloudFermi SOM-ESP32-3 (Lora SX1278 433MHz) - RECOMMENDED FOR PRODUCTION
 * ESP32 with LoRa, LAN and SD Card support.
 Demo and buy at http://www.cloudfermi.com/hardware-module/som-esp32-3/
 ![cloudfermi](https://user-images.githubusercontent.com/29994971/39508642-75b20678-4e0d-11e8-9ec9-5d32a3bec602.JPG)
 
-### 1.2 Heltec ESP32 - WiFi Lora 32
+### 1.2 Heltec ESP32 - WiFi Lora 32 - SUPPORT IN PROGRESS
 * ESP32 board with LoRa, WiFi, BLE support. It even has a built-in LCD. Suggested board: https://iotmaker.vn/board-esp32-wifi-lora-32.html
 ![heltec](https://user-images.githubusercontent.com/29994971/39508060-1f5dbaee-4e0b-11e8-85a1-93f221e583cb.jpg)
 
