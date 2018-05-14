@@ -1,6 +1,6 @@
 ## 1. Board
 We fully test option 1 but option 2 should work (with minor changes), too.
-### 1.1 CloudFermi SOM-ESP32-3 (Lora SX1278 433MHz) - RECOMMENDED FOR PRODUCTION
+### 1.1 CloudFermi SOM-ESP32-3 (Lora SX1278 433MHz) - RECOMMENDED
 * ESP32 with LoRa, LAN and SD Card support.
 Demo and buy at http://www.cloudfermi.com/hardware-module/som-esp32-3/
 ![cloudfermi](https://user-images.githubusercontent.com/29994971/39508642-75b20678-4e0d-11e8-9ec9-5d32a3bec602.JPG)
