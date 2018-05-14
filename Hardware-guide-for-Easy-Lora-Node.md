@@ -5,7 +5,7 @@ We fully test option 1 but option 2 should work (with minor code changes but wir
 * ESP32 board with LoRa, WiFi, BLE support. It even has a built-in LCD. Suggested board: https://iotmaker.vn/board-esp32-wifi-lora-32.html
 ![heltec](https://user-images.githubusercontent.com/29994971/39508060-1f5dbaee-4e0b-11e8-85a1-93f221e583cb.jpg)
 
-### 1.2 Generic ESP32 + RF SPI Lora SX1278 433Mhz Ra-02
+### 1.2 Generic ESP32 + RF SPI Lora SX1278 433Mhz Ra-02 - Try your own
 * ESP32 board: Any ESP32 board with SPI support. Suggested board: http://hshop.vn/products/kit-rf-thu-phat-wifi-ble-esp32-nodemcu-luanode32
 ![esp32](https://user-images.githubusercontent.com/29994971/39508121-75760dfa-4e0b-11e8-8746-a2648eaf7b3c.jpg)
 
