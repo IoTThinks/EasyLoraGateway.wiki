@@ -1,7 +1,6 @@
 # Documentation
 ## [HOME](https://github.com/IoTThinks/EasyLoraGateway/wiki)
-## [ANNOUNCEMENTS & MEETING NOTES](https://github.com/IoTThinks/EasyLoraGateway/wiki/Announcements-and-Meeting-Notes)
-## [1. Goals](https://github.com/IoTThinks/EasyLoraGateway/wiki#1-goals)
+## [1. ANNOUNCEMENTS & MEETING NOTES](https://github.com/IoTThinks/EasyLoraGateway/wiki/Announcements-and-Meeting-Notes)
 ## [2. Long range - LoRa](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa-and-LoRaWAN)
 ### [2.1 What is LoRa?](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa-and-LoRaWAN#1-what-is-lora)
 ### [2.2 Why LoRa?](https://github.com/IoTThinks/EasyLoraGateway/wiki/Long-Range-LoRa-and-LoRaWAN#2-why-lora)
