@@ -2,7 +2,7 @@
 
 ## 2. Meeting notes
 ### 2.1 Meeting notes - 2018-05-19 at Cine Cafe Nguyen Du (HCM)
-Members: Le V. Dat, Bui H. Cuong, Dao D. Nam, Ninh V. Truong, Le Q. Sang, Le H. Cong, Le V. Thien, Nguyen M. Canh and Huynh T. Dat
+* Attending members: Le V. Dat, Bui H. Cuong, Dao D. Nam, Ninh V. Truong, Le Q. Sang, Le H. Cong, Le V. Thien, Nguyen M. Canh and Huynh T. Dat
 
 General agreement on the followings:
 *<b>Goals</b>: Short term goal: To have a working set of Easy LoRa gateway - Developer Edition (Gateway, Node and 3D cases). Long term goal: Establish long range network for IoTs.
