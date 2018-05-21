@@ -10,5 +10,8 @@ General agreement on the followings:
 * <b>Team</b>: To form teams of Industry Advisor, Application team, Hardware team and IoT team based on voluntarily works (no-paid). Fresh members (with no experience but with PASSION) will be instructed by core team.
 * <b>Common Hardware</b>: We will use CloudFermi SOM-ESP32-3 (Lora SX1278 433MHz) for gateway [Contact Bui H. Cuong for one](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guide-for-Easy-Lora-Gateway#11-cloudfermi-som-esp32-3-lora-sx1278-433mhz---recommended). And Heltec ESP32 - WiFi Lora 32 for LoRa node [(Buy one here)](https://github.com/IoTThinks/EasyLoraGateway/wiki/Hardware-guide-for-Easy-Lora-Node#11-heltec-esp32---wifi-lora-32---recommended)
 * <b>Sponsorship</b>: We PERSONALLY sponsor <b>50% discount</b> for CloudFermi SOM-ESP32-3 as our main gateway board.  Valid until <b>15 June 2018</b>. Max 2 CloudFermi boards/member. HURRY UP.
-For Heltec board, we have to buy on our own.
+For Heltec board, we have to buy on our own or we buy for you on be half.
+* <b>Next coming workshop</b>: Workshop 1 - Easy LoRa gateway: Compile, configure and start coding. Estimated on Saturday 02 June 2018.
+
+
 
