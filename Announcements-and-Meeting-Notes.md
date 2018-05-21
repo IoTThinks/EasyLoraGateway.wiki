@@ -12,4 +12,5 @@ General agreement on the followings:
 * <b>Sponsorship</b>: We PERSONALLY sponsor <b>50% discount</b> for CloudFermi SOM-ESP32-3 as our main gateway board.  Valid until <b>15 June 2018</b>. Max 2 CloudFermi boards/member. HURRY UP.
 For Heltec board, we have to buy on our own or we buy for you on be half.
 
-<b>WHAT IS NEXT?</b>Saturday 02 June 2018: Workshop 1 - Easy LoRa gateway: Compile, configure and start coding. 
+<b>WHAT IS NEXT?</b>
+Saturday 02 June 2018: Workshop 1 - Easy LoRa gateway: Compile, configure and start coding. 
