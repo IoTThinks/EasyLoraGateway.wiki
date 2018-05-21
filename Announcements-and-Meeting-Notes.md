@@ -4,7 +4,9 @@
 ### 2.1 Meeting notes - 2018-05-19 at Cine Cafe Nguyen Du (HCM)
 Members: Le V. Dat, Bui H. Cuong, Dao D. Nam, Ninh V. Truong, Le Q. Sang, Le H. Cong, Le V. Thien, Nguyen M. Canh and Huynh T. Dat
 
-Agreed on
-* a
-* b
+General agreement on the followings:
+*<b>Goals</b>: Short term goal: To have a working set of Easy LoRa gateway - Developer Edition (Gateway, Node and 3D cases). Long term goal: Establish long range network for IoTs.
+* <b>Contribution model</b>: To initially form a team as IoT ecosystem. Easy LoRa project to start based on Android's model. Easy LoRa group will keep control of the official source code. EVERYONE has the right to clone, modify and sell products with the source code from LoRa group.
+* <b>Team</b>: To form teams of Industry Advisor, Application team, Hardware team and IoT team based on voluntarily works (no-paid). Fresh members (with no experience but with PASSION) will be instructed by core team.
+* <b>
 
