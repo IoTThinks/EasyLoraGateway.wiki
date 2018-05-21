@@ -1,7 +1,7 @@
 ## 1. Announcements
 
 ## 2. Meeting notes
-### 2.1 Meeting notes - 2018-05-19 at Cine Cafe Nguyen Du (HCM)
+### 2.1 Meeting notes - 2018-05-19 at Cine Cafe Nguyen Du (HCMC)
 * Attending members: Le V. Dat, Bui H. Cuong, Dao D. Nam, Ninh V. Truong, Le Q. Sang, Le H. Cong, Le V. Thien, Nguyen M. Canh and Huynh T. Dat
 
 General agreement on the followings:
@@ -12,7 +12,8 @@ General agreement on the followings:
 * <b>Sponsorship</b>: We PERSONALLY sponsor <b>50% discount</b> for CloudFermi SOM-ESP32-3 as our main gateway board.  Valid until <b>15 June 2018</b>. Max 2 CloudFermi boards/member. HURRY UP.
 For Heltec board, we have to buy on our own or we buy for you on be half.
 
-<b>WHAT IS NEXT?</b>: Workshop 1 - Easy LoRa gateway: Compile, configure and start coding. Estimated on Saturday 02 June 2018.
+<b>WHAT IS NEXT?</b>: Workshop 1 - Easy LoRa gateway: Compile, configure and start coding. 
+Estimated on Saturday 02 June 2018.
 
 
 
