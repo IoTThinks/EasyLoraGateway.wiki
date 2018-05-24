@@ -34,3 +34,10 @@ Now, plug the UART USB to the USB port of the laptop.
 You should see some "light" in both UART USB and Easy LoRa board.
 ![20180524_141449](https://user-images.githubusercontent.com/29994971/40471605-5a002684-5f61-11e8-8ff3-dda138d87c10.jpg)
 
+<b>Notes</b>: For normal operation, we should use a 5V adapter with round output jack.
+* LoRa, WiFi and BLE can take more than 150mA during operation (which more than what USB port can provide). It's strongly recommended to power the board by an external 5V adapter.
+* You can buy one at http://hshop.vn/products/nguon-adapter-dc-5v-2a
+* <b>DO NOT</b> put in the 5V of the board to UART USB and plug in the 5V adapter at the same time.
+Unplug the 5V pin to UART USB and plug in the 5V adapter.
+![power](https://user-images.githubusercontent.com/29994971/40477222-1513434e-5f70-11e8-889d-48beecf45b81.jpg)
+
