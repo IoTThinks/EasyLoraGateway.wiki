@@ -20,7 +20,7 @@ Done.
 * Let everything default and finish installing the Arduino IDE
 ![ide2](https://user-images.githubusercontent.com/29994971/40477845-ae8f5f20-5f71-11e8-9163-45e91629df93.png)
 
-Ok, click Install to install COM driver for Arduino IDE.
+Ok, click Install to install COM driver for Arduino IDE. Total is 4-5 times for many kinds of drivers.
 ![ide3](https://user-images.githubusercontent.com/29994971/40478176-922812ea-5f72-11e8-8a76-5abb32ec99a8.png)
 
 Done.
