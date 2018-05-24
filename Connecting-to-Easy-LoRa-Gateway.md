@@ -2,7 +2,7 @@
 This UART USB is used to link ESP32 board to USB of laptop.
 * We can buy one at http://hshop.vn/products/mach-chuyen-usb-uart-cp2102
 * You need to install the driver (based on your operating system) at https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers.
-* We need to link to the RST pin. So do it right. Without RST pin, you can not upload the sketch to the board.
+* We need to weld the RST pin. So do it right. Without RST pin, you can not upload the sketch to the board.
 
 ![usb uart](https://user-images.githubusercontent.com/29994971/40470956-45d1f9b4-5f5f-11e8-822e-46fa3322e0c9.jpg)
 
@@ -14,9 +14,18 @@ This is the main board.
 ![20180524_135930](https://user-images.githubusercontent.com/29994971/40471286-59d7b704-5f60-11e8-9c17-034684a84c51.jpg)
 
 ## 3. Connecting Easy LoRa board to UART USB
+Now, connect them right:
+* UART USB TXD to Easy Lora RXD. <b>DO IT RIGHT!!!</b>
+* UART USB RXD to Easy Lora TXD. <b>DO IT RIGHT!!!</b>
+* UART USB GND to Easy Lora (-).
+* UART USB 5V to Easy Lora 5V.
+* UART USB DRT/RST to Easy Lora DTR.
+* UART USB RST to Easy Lora RST. You need to weld an extra pin in UART USB.
+
+From top
 ![20180524_140802](https://user-images.githubusercontent.com/29994971/40471496-138cb30c-5f61-11e8-860a-dce2ae7d0bb9.jpg)
 
-Upside down
+From other side
 ![20180524_140843](https://user-images.githubusercontent.com/29994971/40471553-365ae6e2-5f61-11e8-88ea-1d19793c7f29.jpg)
 
 ## 4. Connect USB UART to USB port of laptop
