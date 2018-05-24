@@ -3,3 +3,12 @@
 
 ## 2. Easy LoRa board - CloudFermi
 ![20180524_135930](https://user-images.githubusercontent.com/29994971/40471286-59d7b704-5f60-11e8-9c17-034684a84c51.jpg)
+
+## 3. Connecting Easy LoRa board to UART USB
+![20180524_140802](https://user-images.githubusercontent.com/29994971/40471496-138cb30c-5f61-11e8-860a-dce2ae7d0bb9.jpg)
+
+Upside down
+![20180524_140843](https://user-images.githubusercontent.com/29994971/40471553-365ae6e2-5f61-11e8-88ea-1d19793c7f29.jpg)
+
+## 4. Connect USB UART to USB port of laptop
+![20180524_141449](https://user-images.githubusercontent.com/29994971/40471605-5a002684-5f61-11e8-8ff3-dda138d87c10.jpg)
