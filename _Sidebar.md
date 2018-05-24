@@ -33,4 +33,6 @@
 * [Compilation guide](https://github.com/IoTThinks/EasyLoraGateway/wiki/Compilation-guide-for-Easy-LoRa-Node)
 * [Main EasyLoraNode](https://github.com/IoTThinks/EasyLoraGateway/wiki/Main-modules-for-Easy-LoRa-Node)
 
+## [7. Useful links and resourcesư(https://github.com/IoTThinks/EasyLoraGateway/wiki/Useful-links-and-resources)
+
 
