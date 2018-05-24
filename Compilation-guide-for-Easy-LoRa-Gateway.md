@@ -1,4 +1,4 @@
-**YOU ONLY NEED TO DO IT ONCE.**
+**NOTE: YOU ONLY NEED TO DO IT ONCE.**
 
 ## 1. Install USB UART driver
 Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
