@@ -1,6 +1,6 @@
 ## 1. UART USB
 This UART USB is used to link ESP32 board to USB of laptop.
-* We can buy one at http://hshop.vn/products/mach-chuyen-usb-uart-cp2102
+* We can buy one at http://www.proe.vn/cp2102-usb-to-ttl-uart-full_p1_1-1_2-1_3-744_4-845_9-2_11-20_12-1_13-8.html OR http://hshop.vn/products/mach-chuyen-usb-uart-cp2102
 * You need to install the driver (based on your operating system) at https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers.
 * We need to weld the RTS pin. So do it right. Without RTS pin, you can not upload the sketch to the board.
 
