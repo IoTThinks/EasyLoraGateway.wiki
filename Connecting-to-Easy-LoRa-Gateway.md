@@ -1,4 +1,8 @@
 ## 1. UART USB
+This UART USB is used to link ESP32 board to USB of laptop.
+We can buy one at http://hshop.vn/products/mach-chuyen-usb-uart-cp2102
+You need to install the driver (based on your operating system) at https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers.
+
 ![usb uart](https://user-images.githubusercontent.com/29994971/40470956-45d1f9b4-5f5f-11e8-822e-46fa3322e0c9.jpg)
 
 ## 2. Easy LoRa board - CloudFermi
