@@ -1,3 +1,5 @@
+YOU ONLY NEED TO DO IT ONCE.
+
 ## 1. Install USB UART driver
 Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 * Download the driver based on your operating system. My operating system is Windows 7 (64-bit).
