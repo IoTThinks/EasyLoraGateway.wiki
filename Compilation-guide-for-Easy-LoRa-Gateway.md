@@ -17,6 +17,10 @@ Done.
 * Go to https://www.arduino.cc and download the latest Arduino IDE. Click "Just download" to get the installation file.
 ![ide1](https://user-images.githubusercontent.com/29994971/40475647-4885dcd6-5f6c-11e8-8c3c-ed1637936b00.png)
 
+* Let everything default and finish installing the Arduino IDE
+![ide2](https://user-images.githubusercontent.com/29994971/40477845-ae8f5f20-5f71-11e8-9163-45e91629df93.png)
+Done.
+
 ## 3. Install library for ESP32
 
 ## 4. Install third-party library
