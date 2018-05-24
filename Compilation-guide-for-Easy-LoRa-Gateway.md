@@ -7,9 +7,9 @@ Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bri
 Don't know what is 64 bit? Then use the 64 bit version. 
 ![uart-driver-2](https://user-images.githubusercontent.com/29994971/40474591-a51463f8-5f69-11e8-9312-e5aa3a55b01e.png)
 
-* After finishing install the driver, put in your UART USB, check the Computer management > Device Manager > Ports, you should see "Silicaon Labs CP210x USB to UART Bridge". Your COM number may be different. So remmember your COM number for later section.
+* After finishing installing the driver, put in your UART USB to your USB port of your laptop, check the Computer management > Device Manager > Ports, you should see "Silicaon Labs CP210x USB to UART Bridge". Your COM number may be different. So remmember your COM number for later section.
 ![uart-driver-3](https://user-images.githubusercontent.com/29994971/40474592-a6693f6c-5f69-11e8-86ca-b942445c30c1.png)
-
+Done.
 
 ## 2. Install Arduino IDE
 
