@@ -19,7 +19,7 @@ Now, connect them right:
 * UART USB RXD to Easy Lora TXD. <b>DO IT RIGHT!!!</b>
 * UART USB GND to Easy Lora (-).
 * UART USB 5V to Easy Lora 5V.
-* UART USB DRT/RST to Easy Lora DTR.
+* UART USB DTR/RTS to Easy Lora DTR.
 * UART USB RTS to Easy Lora RTS. You need to weld an extra pin in UART USB.
 * Connect the antenna to the chip LoRRa in the Easy LoRa board.
 
