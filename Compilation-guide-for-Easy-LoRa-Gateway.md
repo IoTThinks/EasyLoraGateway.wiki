@@ -14,6 +14,8 @@ Don't know what is 64 bit? Then use the 64 bit version.
 Done.
 
 ## 2. Install Arduino IDE
+* Go to https://www.arduino.cc and download the latest Arduino IDE. Click "Just download" to get the installation file.
+![ide1](https://user-images.githubusercontent.com/29994971/40475647-4885dcd6-5f6c-11e8-8c3c-ed1637936b00.png)
 
 ## 3. Install library for ESP32
 
