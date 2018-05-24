@@ -21,6 +21,7 @@ Now, connect them right:
 * UART USB 5V to Easy Lora 5V.
 * UART USB DRT/RST to Easy Lora DTR.
 * UART USB RST to Easy Lora RST. You need to weld an extra pin in UART USB.
+* Connect the antenna to the chip LoRRa in the Easy LoRa board.
 
 From top
 ![20180524_140802](https://user-images.githubusercontent.com/29994971/40471496-138cb30c-5f61-11e8-860a-dce2ae7d0bb9.jpg)
@@ -29,4 +30,7 @@ From other side
 ![20180524_140843](https://user-images.githubusercontent.com/29994971/40471553-365ae6e2-5f61-11e8-88ea-1d19793c7f29.jpg)
 
 ## 4. Connect USB UART to USB port of laptop
+Now, plug the UART USB to the USB port of the laptop.
+You should see some "light" in both UART USB and Easy LoRa board.
 ![20180524_141449](https://user-images.githubusercontent.com/29994971/40471605-5a002684-5f61-11e8-8ff3-dda138d87c10.jpg)
+
