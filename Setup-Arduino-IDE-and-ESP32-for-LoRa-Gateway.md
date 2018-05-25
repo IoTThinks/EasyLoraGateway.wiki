@@ -26,9 +26,3 @@ Ok, click Install to install COM driver for Arduino IDE. Total is 4-5 times for 
 Done.
 
 ## 3. Install library for ESP32
-
-## 4. Install third-party library
-
-## 5. Download Easy LoRa source code
-
-## 6. Compile Easy LoRa source code
