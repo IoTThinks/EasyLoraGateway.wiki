@@ -37,3 +37,5 @@ We can use git to download the ESP32 library. However, let do it the simplest wa
 * Unzip the espressif file above and copy the content INSIDE the zip file to C:\Program Files (x86)\Arduino\hardware\espressif\esp32
 ![esp32-3](https://user-images.githubusercontent.com/29994971/40570791-ad5c27b2-60b8-11e8-87dc-aab7f9e91e4e.png)
 
+* After copying the files, it should be like the below.
+![esp32-4](https://user-images.githubusercontent.com/29994971/40570816-00657c42-60b9-11e8-8324-a59629af9058.png)
