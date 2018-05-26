@@ -15,3 +15,5 @@ We do not try to do something complicated or LoRaWAN. The architecture is bellow
 
 ### 3. Links
 * Facebook group - IoTThinks: https://www.facebook.com/groups/iotthinks/
+* Easy LoRa Drive (For file documentations / manuals): https://tinyurl.com/EasyLoRa-Drive
+* Easy LoRa Wiki: https://github.com/IoTThinks/EasyLoraGateway/wiki
