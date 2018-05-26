@@ -31,4 +31,8 @@ We can use git to download the ESP32 library. However, let do it the simplest wa
 * Go to https://github.com/espressif/arduino-esp32, Click on "Clone and download" > Download ZIP.
 ![esp32-1](https://user-images.githubusercontent.com/29994971/40570635-fa760718-60b6-11e8-9bb9-0e38ad95077b.png)
 
+* Go to C:\Program Files (x86)\Arduino\hardware\, create a folder espressif and create a subfolder esp32 inside espressif 
+![esp32-2](https://user-images.githubusercontent.com/29994971/40570742-1b71422e-60b8-11e8-9275-c7a511ed125a.png)
+
+
 
