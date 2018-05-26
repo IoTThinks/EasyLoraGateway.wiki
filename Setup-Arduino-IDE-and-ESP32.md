@@ -7,7 +7,7 @@ Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bri
 Don't know what is 64 bit? Then use the 64 bit version. 
 ![uart-driver-2](https://user-images.githubusercontent.com/29994971/40474591-a51463f8-5f69-11e8-9312-e5aa3a55b01e.png)
 
-* After finishing installing the driver, put in your UART USB to your USB port of your laptop, check the Computer management > Device Manager > Ports, you should see "Silicaon Labs CP210x USB to UART Bridge". Your COM number may be different. So remmember your COM number for later section.
+* After finishing installing the driver, put in your UART USB to your USB port of your laptop, check the Computer management > Device Manager > Ports, you should see "Silicon Labs CP210x USB to UART Bridge". Your COM number may be different. So remmember your COM number for later section.
 ![uart-driver-3](https://user-images.githubusercontent.com/29994971/40474592-a6693f6c-5f69-11e8-86ca-b942445c30c1.png)
 Done.
 
@@ -42,6 +42,7 @@ We can use git to download the ESP32 library. However, let do it the simplest wa
 
 * Now open Arduino IDE, click Tools > Board > (scroll down) ESP32 Dev Module. If you see a lot of ESP32 boards, you've DONE successfully.
 ![esp32-5](https://user-images.githubusercontent.com/29994971/40570851-6a6b202e-60b9-11e8-8a55-7bdb41fbbd13.png)
+Done.
 
 <b>References</b>:
 * We would like to thanks IoTMaker.vn for their clear documents at https://esp32.vn/arduino/install.html#chuan-bi. We have used it for our very first use of ESP32 some time back.
