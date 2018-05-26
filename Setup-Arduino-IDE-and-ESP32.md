@@ -1,5 +1,3 @@
-**NOTE: YOU ONLY NEED TO DO IT ONCE.**
-
 ## 1. Install USB UART driver
 Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 * Download the driver based on your operating system. My operating system is Windows 7 (64-bit).
@@ -26,3 +24,11 @@ Ok, click Install to install COM driver for Arduino IDE. Total is 4-5 times for 
 Done.
 
 ## 3. Install library for ESP32
+We need to install ESP32 library for Easy LoRa gateway as it uses ESP32 as the core processor.
+ESP32 controlls GPIO, WiFi, BLE and even SPI for LoRa.
+We can use git to download the ESP32 library. However, let do it the simplest way.
+
+* Go to https://github.com/espressif/arduino-esp32, Click on "Clone and download" > Download ZIP.
+![esp32-1](https://user-images.githubusercontent.com/29994971/40570635-fa760718-60b6-11e8-9bb9-0e38ad95077b.png)
+
+
