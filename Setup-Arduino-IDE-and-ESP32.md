@@ -39,3 +39,9 @@ We can use git to download the ESP32 library. However, let do it the simplest wa
 
 * After copying the files, it should be like the below.
 ![esp32-4](https://user-images.githubusercontent.com/29994971/40570816-00657c42-60b9-11e8-8324-a59629af9058.png)
+
+* Now open Arduino IDE, click Tools > Board > (scroll down) ESP32 Dev Module. If you see a lot of ESP32 boards, you've DONE successfully.
+![esp32-5](https://user-images.githubusercontent.com/29994971/40570851-6a6b202e-60b9-11e8-8a55-7bdb41fbbd13.png)
+
+<b>References</b>:
+* We would like to thanks IoTMaker.vn for their clear documents at https://esp32.vn/arduino/install.html#chuan-bi. We have used it for our very first use of ESP32 some time back.
