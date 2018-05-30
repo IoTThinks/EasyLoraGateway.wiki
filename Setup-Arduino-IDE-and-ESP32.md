@@ -50,6 +50,7 @@ We can use git to download the ESP32 library. However, let do it the simplest wa
 ![ide5](https://user-images.githubusercontent.com/29994971/40697033-ac575b60-63f2-11e8-8a73-1172de6d8da9.png)
 
 * Reboot Arduino IDE.
+
 Done.
 
 <b>References</b>:
