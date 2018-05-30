@@ -43,8 +43,10 @@ We can use git to download the ESP32 library. However, let do it the simplest wa
 * Now open Arduino IDE, click Tools > Board > (scroll down) ESP32 Dev Module. If you see a lot of ESP32 boards, you've DONE successfully.
 ![esp32-5](https://user-images.githubusercontent.com/29994971/40570851-6a6b202e-60b9-11e8-8a55-7bdb41fbbd13.png)
 
-* Go to C:\Program Files (x86)\Arduino\hardware\espressif\esp32\tools, double click on <b>get.exe</b> and wait to finish download.
-After finishing download, you should see xtensa-esp32-elf folder.
+* Go to C:\Program Files (x86)\Arduino\hardware\espressif\esp32\tools, click on <b>get.exe</b> and <b>Run as Administrator</b>
+![ide4](https://user-images.githubusercontent.com/29994971/40697534-d7d078e2-63f4-11e8-8ef9-59f07a88c335.png)
+
+* After finishing download, you should see xtensa-esp32-elf folder.
 ![ide5](https://user-images.githubusercontent.com/29994971/40697033-ac575b60-63f2-11e8-8a73-1172de6d8da9.png)
 
 * Reboot Arduino IDE.
