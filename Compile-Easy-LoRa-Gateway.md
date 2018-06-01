@@ -10,3 +10,6 @@
 ## 3. Compile Easy LoRa source code
 * Go to EasyLoraGateway, open the main ino - EasyLoraGateway.ino
 ![gw-src4](https://user-images.githubusercontent.com/29994971/40825138-eb794a88-65a0-11e8-90c8-c4e5b6708e20.jpg)
+
+* Select board ESP32 Dev Module
+![gw-src5](https://user-images.githubusercontent.com/29994971/40825346-7fa59b1c-65a1-11e8-992a-3e184ad2a95c.jpg)
