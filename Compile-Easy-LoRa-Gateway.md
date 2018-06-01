@@ -8,3 +8,5 @@
 ![gw-src3](https://user-images.githubusercontent.com/29994971/40824933-293f0ef8-65a0-11e8-81fc-29264a1487db.jpg)
 
 ## 3. Compile Easy LoRa source code
+* Go to EasyLoraGateway, open the main ino - EasyLoraGateway.ino
+![gw-src4](https://user-images.githubusercontent.com/29994971/40825138-eb794a88-65a0-11e8-90c8-c4e5b6708e20.jpg)
