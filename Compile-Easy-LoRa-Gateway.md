@@ -28,3 +28,8 @@
 
 * Select board ESP32 Dev Module
 ![gw-src5](https://user-images.githubusercontent.com/29994971/40825346-7fa59b1c-65a1-11e8-992a-3e184ad2a95c.jpg)
+
+* Compile, if everything is OK, you will see "Done compiling".
+![gw-src11](https://user-images.githubusercontent.com/29994971/40827177-0ace6016-65a7-11e8-9418-10dee3c973f2.jpg)
+
+DONE.
