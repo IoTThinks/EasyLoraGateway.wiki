@@ -1,4 +1,8 @@
 ## 1. Install third-party library
+* Install third-party library in Arduino IDE, Tools > Include library > Manage Libraries
+![gw-src6](https://user-images.githubusercontent.com/29994971/40825534-05e9566e-65a2-11e8-944d-4635adea57da.jpg)
+
+
 
 ## 2. Download Easy LoRa source code
 * Use git to download or clone the whole source code, Clone or download > Download ZIP
