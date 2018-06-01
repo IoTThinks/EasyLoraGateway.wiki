@@ -5,7 +5,8 @@
 * Install library for MQTT, select "MQTT by Joel Gaehwiler"
 ![gw-src7](https://user-images.githubusercontent.com/29994971/40825943-5fac6352-65a3-11e8-985a-790804a191c1.jpg)
 
-
+* Install library for LoRa, select "LoRa by Sandeep Mistry"
+![gw-src8](https://user-images.githubusercontent.com/29994971/40826280-6a6ab662-65a4-11e8-83b1-907f28b9ee9f.jpg)
 
 ## 2. Download Easy LoRa source code
 * Use git to download or clone the whole source code, Clone or download > Download ZIP
