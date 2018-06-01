@@ -2,6 +2,9 @@
 * Install third-party library in Arduino IDE, Tools > Include library > Manage Libraries
 ![gw-src6](https://user-images.githubusercontent.com/29994971/40825534-05e9566e-65a2-11e8-944d-4635adea57da.jpg)
 
+* Install library for MQTT, select "MQTT by Joel Gaehwiler"
+![gw-src7](https://user-images.githubusercontent.com/29994971/40825943-5fac6352-65a3-11e8-985a-790804a191c1.jpg)
+
 
 
 ## 2. Download Easy LoRa source code
