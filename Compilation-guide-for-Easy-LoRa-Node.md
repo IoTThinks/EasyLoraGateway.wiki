@@ -1,5 +1,6 @@
 ## 1. Connect Easy LoRa Node to laptop
 Just simply plug the micro usb of Heltec board to the usb port of your laptop.
+![node-4](https://user-images.githubusercontent.com/29994971/40830453-ad5c3872-65b0-11e8-95f0-ef43f6cd3891.png)
 
 ## 2. Setup Arduino IDE and ESP32 library
 Easy LoRa node uses Heltec Lora Wifi 32 which is an ESP32 board. Hence, the instruction to setup Arduino IDE and ESP32 library is the same as with Easy LoRa gateway.
