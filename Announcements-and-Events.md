@@ -34,3 +34,4 @@ Q&A:
 * The availability of a case (cover) for the gateway: We will provide a 3D case for Easy LoRa - Developer Edition.
 * The availability of LoRaWAN for the gateway: We would likely to use LoRaWAN for Enterprise Edition only. Developer Edition and Standard Edition will have LoRa support.
 * The availability of Easy LoRa node: We will launch the Easy LoRa node very soon but for group members only.
+* Test of range and interference for LoRa: We will conduct tests of medium scale with 50-100 nodes using group members' boards.
