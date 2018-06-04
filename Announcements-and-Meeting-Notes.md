@@ -1,7 +1,7 @@
 ## 1. Announcements
 
 ## 2. Meeting notes
-### 2.1 Meeting notes - 2018-05-19 at Cine Cafe Nguyen Du (HCMC)
+### 2.1 Meetup 1 (2018-05-19 in Cine Cafe Nguyen Du - HCMC)
 * Attending members: Le V. Dat, Bui H. Cuong, Dao D. Nam, Ninh V. Truong, Le Q. Sang, Le H. Cong, Le V. Thien, Nguyen M. Canh and Huynh T. Dat
 
 General agreement on the followings:
@@ -15,4 +15,20 @@ For Heltec board, we have to buy on our own or we buy for you on be half.
 <b>WHAT IS NEXT?</b>
 * Saturday 02 June 2018: Workshop 1 - Easy LoRa gateway: Compile, configure and start coding. 
 
-### 2.2 Easy LoRa Workshop 1 - Configure, compile and code
+### 2.2 Workshop 1 - Configure, compile and code (2018-06-02 in SHTP Innovation Hub, 35 Nguyễn Thông, Q3, TPHCM)
+* Attending members: 20-30 people.
+* Slide: [here](https://drive.google.com/open?id=10_yIBaJU6gW9GCXWQhEq0LWSdMw0c56k)
+* Video: To be done.
+
+Summary:
+* Brief on what LoRa is and our opportunities for a LoRa gateway.
+* Brief on the timeline: Next milestone: Easy LoRa gateway - Developer Edition (June 2018).
+* Brief on how to compile, configure and code for Easy LoRa gateway.
+
+Q&A:
+* Pin mapping for Easy LoRa gateway: We will provide the pin mapping for the board.
+* The availability of a screen for Easy LoRa gateway: We will do R&D to fit in a LCD into UART pins.
+* The availability of an very easy to use gateway: We will provide an Easy LoRa - Standard Edition for SME and home-users at the end of 2018.
+* The availability of a case (cover) for the gateway: We will provide a 3D case for Easy LoRa - Developer Edition.
+* The availability of LoRaWAN for the gateway: We would likely to use LoRaWAN for Enterprise Edition only. Developer Edition and Standard Edition will have LoRa support.
+* The availability of Easy LoRa node: We will launch the Easy LoRa node very soon but for group members only.
