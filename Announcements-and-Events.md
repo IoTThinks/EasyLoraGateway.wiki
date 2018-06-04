@@ -22,12 +22,12 @@ For Heltec board, we have to buy on our own or we buy for you on be half.
 * Slide: [here](https://drive.google.com/open?id=10_yIBaJU6gW9GCXWQhEq0LWSdMw0c56k)
 * Video: To be done.
 
-Summary:
+<b>Summary:</b>
 * Brief on what LoRa is and our opportunities for a LoRa gateway.
 * Brief on the timeline: Next milestone: Easy LoRa gateway - Developer Edition (June 2018).
 * Brief on how to compile, configure and code for Easy LoRa gateway.
 
-Q&A:
+<b>Q&A:</b>
 * Pin mapping for Easy LoRa gateway: We will provide the pin mapping for the board.
 * The availability of a screen for Easy LoRa gateway: We will do R&D to fit in a LCD into UART pins.
 * The availability of an very easy to use gateway: We will provide an Easy LoRa - Standard Edition for SME and home-users at the end of 2018.
@@ -35,3 +35,6 @@ Q&A:
 * The availability of LoRaWAN for the gateway: We would likely to use LoRaWAN for Enterprise Edition only. Developer Edition and Standard Edition will have LoRa support.
 * The availability of Easy LoRa node: We will launch the Easy LoRa node very soon but for group members only.
 * Test of range and interference for LoRa: We will conduct tests of medium scale with 50-100 nodes using group members' boards.
+
+<b>WHAT IS NEXT?</b> - Meetup 2 - Crowdfunding or Investment model?
+The exact date is to be finalized in June 2018.
