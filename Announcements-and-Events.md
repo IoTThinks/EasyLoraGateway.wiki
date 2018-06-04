@@ -36,5 +36,6 @@ For Heltec board, we have to buy on our own or we buy for you on be half.
 * The availability of Easy LoRa node: We will launch the Easy LoRa node very soon but for group members only.
 * Test of range and interference for LoRa: We will conduct tests of medium scale with 50-100 nodes using group members' boards.
 
-<b>WHAT IS NEXT?</b> - Meetup 2 - Crowdfunding or Investment model?
+<b>WHAT IS NEXT?</b>
+* Meetup 2 - Crowdfunding or Investment model?
 The exact date is to be finalized in June 2018.
