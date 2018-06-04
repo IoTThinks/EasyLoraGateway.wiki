@@ -1,6 +1,6 @@
 ## 1. Announcements
 
-## 2. Meeting notes
+## 2. Events
 ### 2.1 Meetup 1 (2018-05-19 in Cine Cafe Nguyen Du - HCMC)
 * Attending members: Le V. Dat, Bui H. Cuong, Dao D. Nam, Ninh V. Truong, Le Q. Sang, Le H. Cong, Le V. Thien, Nguyen M. Canh and Huynh T. Dat
 
