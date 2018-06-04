@@ -14,3 +14,5 @@ For Heltec board, we have to buy on our own or we buy for you on be half.
 
 <b>WHAT IS NEXT?</b>
 * Saturday 02 June 2018: Workshop 1 - Easy LoRa gateway: Compile, configure and start coding. 
+
+### 2.2 Easy LoRa Workshop 1 - Configure, compile and code
