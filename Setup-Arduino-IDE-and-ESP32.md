@@ -54,7 +54,7 @@ We can use git to download the ESP32 library. However, let do it the simplest wa
 Done.
 
 ## 4. Troubleshooting:
-* IF you have some warnings about "Invalid library found ... BLE or AzureIoT", the clone doesnt get all sourcecode about BLT or AzueIoT. You can simply ignore them if you're not using BLE or AzueIoT. OR you can get all the source code as bellow INSTEAD of Step 3.
+* IF you have some warnings about "Invalid library found ... BLE or AzureIoT", the clone in step 3 doesn't get all sourcecode about BLT or AzueIoT. You can simply ignore them if you're not using BLE or AzueIoT. OR you can instead [here](https://git-scm.com/download/win) and get all the source code as bellow INSTEAD of Step 3.
 `git clone --recursive -j8 https://github.com/espressif/arduino-esp32.git`
 ![git-esp32](https://user-images.githubusercontent.com/29994971/41085518-79814f64-6a61-11e8-884c-a5c5d5473766.jpg)
 
