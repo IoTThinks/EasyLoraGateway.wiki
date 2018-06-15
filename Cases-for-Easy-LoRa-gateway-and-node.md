@@ -2,6 +2,7 @@ You can use these STL files to do 3D print for cases of Easy LoRa gateway and no
 
 ## 1. Easy LoRa gateway
 You can download STL files here and create a case with 3D printer.
+
 [Case for Easy LoRa gateway](https://drive.google.com/drive/u/6/folders/1o66pnzIjCPKvZrsUiy3AINIas5aeYN9S)
 
 ## 2. Easy LoRa node
