@@ -2,7 +2,9 @@
 
 ## 2. Events
 ### 2.1 Meetup 1 (2018-05-19 in Cine Cafe Nguyen Du - HCMC)
-* Attending members: Le V. Dat, Bui H. Cuong, Dao D. Nam, Ninh V. Truong, Le Q. Sang, Le H. Cong, Le V. Thien, Nguyen M. Canh and Huynh T. Dat
+![meetup 1-1](https://user-images.githubusercontent.com/29994971/41497972-534673ac-718b-11e8-97a0-9eb60d802747.JPG)
+
+![meetup 1-2](https://user-images.githubusercontent.com/29994971/41497971-530f09e4-718b-11e8-98fd-7937d7888b12.JPG)
 
 General agreement on the followings:
 * <b>Goals</b>: Short term goal: To have a working set of <b>Easy LoRa gateway - Developer Edition</b> (Gateway, Node and 3D cases). Long term goal: Establish long range network for IoTs.
@@ -39,3 +41,6 @@ For Heltec board, we have to buy on our own or we buy for you on be half.
 <b>WHAT IS NEXT?</b>
 * Meetup 2 - Crowdfunding or Investment model?
 The exact date is to be finalized in June 2018.
+
+### 2.2 Meetup 2 (2018-06-16 in Cine Cafe Nguyen Du - HCMC)
+![meetup2](https://user-images.githubusercontent.com/29994971/41497974-5c30c256-718b-11e8-9e7d-533cb3c8391b.jpg)
