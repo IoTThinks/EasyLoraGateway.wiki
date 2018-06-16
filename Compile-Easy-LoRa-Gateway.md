@@ -35,5 +35,5 @@
 DONE.
 
 ## 4. Troubleshooting
-* Divide by zero when running the gateway. If you hit this error, try to install/downgrade the LoRa library in step 1 to version <b>0.3.0</b>. This seems to be LoRa library issue.
+* Divide by zero when running the gateway. If you hit this error, try to install/downgrade the LoRa library in step 1 to version <b>0.3.0</b>. This seems to be LoRa library issue. After downgrading to LoRa 0.3.0, remmeber to reboot Arduino IDE.
 ![dividebyzero](https://user-images.githubusercontent.com/29994971/41496051-33967154-7160-11e8-8ca6-8f5c89cf24bd.png)
